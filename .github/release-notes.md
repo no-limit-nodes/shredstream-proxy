@@ -11,6 +11,7 @@ chmod +x jito-shredstream-proxy-x86_64-unknown-linux-gnu
 RUST_LOG=info ./jito-shredstream-proxy-x86_64-unknown-linux-gnu shredstream \
   --block-engine-url https://fra.jito.nolimitnodes.com \
   --auth-keypair shredstream-keypair.json \
+  --desired-regions frankfurt \
   --dest-ip-ports 127.0.0.1:8001
 ```
 Register the keypair's **public** key in the NoLimitNodes dashboard first, and allow incoming UDP on `--src-bind-port` (default 20000) from the source IP shown there.

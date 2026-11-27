@@ -188,7 +188,7 @@ This fork works with Alpenglow blocks, and entry batches with transaction v1 are
 
 - [`scripts/get_tvu_port.sh`](scripts/get_tvu_port.sh) prints your validator's TVU (shred listen) port. With the `solana` CLI and a ledger at `LEDGER_DIR` (default `/solana/ledger`) it uses `agave-validator` (CLI 2.x) or `solana-validator` (CLI 1.x) `contact-info`. Otherwise it queries the RPC at `HOST` (default `http://localhost:8899`) with `curl` and `jq`, which assumes the default port allocation order and is not guaranteed to be accurate.
 - [`scripts/create_test_listeners.sh`](scripts/create_test_listeners.sh) starts `busybox nc` UDP listeners on ports 9900, 9901 and 9902 for local testing. Rerun it every time the proxy is killed.
-- `b` and `p` are the upstream Docker helper scripts. They build images tagged `jitolabs/jito-shredstream-proxy` and either run (`b`) or push (`p`) them.
+- `b` and `p` are the upstream Docker helper scripts. They build an image tagged `$ORG/jito-shredstream-proxy` and either run (`b`, `ORG` defaults to `local`) or push (`p`, requires `ORG` to be set) it.
 
 ## UDP receive buffer
 
