@@ -356,6 +356,16 @@ Background on ShredStream: https://docs.jito.wtf/lowlatencytxnfeed/
 - [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0)
 - [gRPC](https://grpc.io)
 
+## Related repositories
+
+More open-source tools from NoLimitNodes:
+
+- [jito-shredstream-proxy-setup](https://github.com/no-limit-nodes/jito-shredstream-proxy-setup): Install and run the Jito shredstream proxy on Linux
+- [jito-shredstream-alternative](https://github.com/no-limit-nodes/jito-shredstream-alternative): Migration kit for moving Solana shred feeds to a new provider
+- [Shred_Bench](https://github.com/no-limit-nodes/Shred_Bench): Compare raw Solana shred feeds on one host
+
+See [all NoLimitNodes repositories](https://github.com/no-limit-nodes).
+
 ---
 
 <p align="center">
